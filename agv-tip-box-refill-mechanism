@@ -1,1 +1,0 @@
-# agv-tip-box-refill-mechanism
